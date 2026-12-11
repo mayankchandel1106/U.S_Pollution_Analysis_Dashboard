@@ -31,3 +31,6 @@ The objective was to transform environmental data into an interactive analytical
 This project demonstrates my ability to work with environmental datasets, structure analytical information, identify geographical and historical patterns, and communicate findings through interactive business intelligence dashboards.
 
 **Key Takeaway:** Converting raw environmental data into structured, meaningful, and accessible visual insights through data analytics and storytelling.
+
+**Dashboard Screenshot**
+![Dashboard](https://github.com/mayankchandel1106/U.S_Pollution_Analysis_Dashboard/blob/main/US._pollution_Analysis_Dashboard_Screenshot.png)
